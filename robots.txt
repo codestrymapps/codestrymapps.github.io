@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://codestrymapps.github.io/aistomp/sitemap.xml
+Sitemap: https://codestrymapps.github.io/gadgetistics/sitemap.xml
